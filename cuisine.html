@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title data-en="Bangladesh – Cuisine" data-zh="孟加拉国 – 美食">孟加拉国 – 美食</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+<nav class="navbar" id="navbar">
+  <div class="nav-brand">
+    <span class="brand-icon">🇧🇩</span>
+    <span data-en="Bangladesh" data-zh="孟加拉国">孟加拉国</span>
+  </div>
+  <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+    <i class="fas fa-bars"></i>
+  </button>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="index.html"     data-page="home"      data-en="Home"         data-zh="首页">首页</a></li>
+    <li><a href="divisions.html" data-page="divisions" data-en="Divisions"    data-zh="行政区">行政区</a></li>
+    <li><a href="nature.html"    data-page="nature"    data-en="Nature"       data-zh="自然奇观">自然奇观</a></li>
+    <li><a href="festivals.html" data-page="festivals" data-en="Festivals"    data-zh="节日">节日</a></li>
+    <li><a href="cuisine.html"   data-page="cuisine"   data-en="Cuisine"      data-zh="美食">美食</a></li>
+    <li><a href="icons.html"     data-page="icons"     data-en="Icons"        data-zh="文化名人">文化名人</a></li>
+    <li><a href="art.html"       data-page="art"       data-en="Art"          data-zh="艺术手工">艺术手工</a></li>
+    <li><a href="history.html"   data-page="history"   data-en="History"      data-zh="历史古迹">历史古迹</a></li>
+    <li><a href="rivers.html"    data-page="rivers"    data-en="Rivers"       data-zh="河流生活">河流生活</a></li>
+    <li><a href="travel.html"    data-page="travel"    data-en="Travel"       data-zh="旅行指南">旅行指南</a></li>
+    <li><a href="gallery.html"   data-page="gallery"   data-en="Gallery"      data-zh="图片库">图片库</a></li>
+    <li><a href="contact.html"   data-page="contact"   data-en="Contact"      data-zh="联系我们">联系我们</a></li>
+  </ul>
+  <div class="lang-switcher">
+  <button id="themeBtn" class="lang-btn" aria-label="Toggle theme">
+    <i class="fas fa-moon"></i>
+  </button>
+  <button id="langBtn" class="lang-btn">
+    <i class="fas fa-globe"></i>
+    <span id="langLabel">EN</span>
+  </button>
+</div>
+</nav>
+
+<main>
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title" data-en="Flavours of Bangladesh" data-zh="孟加拉国的美食">孟加拉国的美食</h2>
+      <p class="section-sub" data-en="Spicy, aromatic, and utterly irresistible — Bengali cuisine is a feast for all senses." data-zh="香辣可口，令人垂涎——孟加拉美食是所有感官的盛宴。">香辣可口，令人垂涎——孟加拉美食是所有感官的盛宴。</p>
+      <div class="tabs">
+        <button class="tab-btn active" data-tab="main" data-en="Main Dishes" data-zh="主菜">主菜</button>
+        <button class="tab-btn" data-tab="street" data-en="Street Food" data-zh="街头小吃">街头小吃</button>
+        <button class="tab-btn" data-tab="desserts" data-en="Desserts" data-zh="甜点">甜点</button>
+      </div>
+      <div class="tab-content active" id="tab-main">
+        <div class="dish-grid">
+          <div class="dish-card" data-tip-en="Hilsa is the national fish of Bangladesh!" data-tip-zh="伊力沙是孟加拉国的国鱼！"><img src="images/Hilsa Fish Curry.jpg" alt="Hilsa"/><h4 data-en="Hilsa Fish Curry" data-zh="伊力沙鱼咖喱">伊力沙鱼咖喱</h4><p data-en="The crown jewel of Bengali cuisine — Hilsa cooked in mustard and turmeric." data-zh="孟加拉美食的王冠——用芥末和姜黄烹制的伊力沙鱼。">孟加拉美食的王冠——用芥末和姜黄烹制的伊力沙鱼。</p></div>
+          <div class="dish-card" data-tip-en="Biryani arrived with Mughal emperors!" data-tip-zh="比亚尼随莫卧儿皇帝传入！"><img src="images/Kacchi Biryani.jpg" alt="Biryani"/><h4 data-en="Kacchi Biryani" data-zh="卡奇比亚尼">卡奇比亚尼</h4><p data-en="Slow-cooked layered rice and mutton — a Dhaka wedding staple for centuries." data-zh="慢煮分层米饭和羊肉——几个世纪以来达卡婚礼的主食。">慢煮分层米饭和羊肉——几个世纪以来达卡婚礼的主食。</p></div>
+          <div class="dish-card" data-tip-en="Dal is eaten at every meal across Bangladesh!" data-tip-zh="豆汤在孟加拉国每餐都有！"><img src="images/Dal Bhat.jpg" alt="Dal Bhat"/><h4 data-en="Dal Bhat" data-zh="豆汤米饭">豆汤米饭</h4><p data-en="The everyday soul food — lentil soup and steamed rice, the heartbeat of every home." data-zh="日常的灵魂食物——扁豆汤和蒸米饭，每个家庭的心脏。">日常的灵魂食物——扁豆汤和蒸米饭，每个家庭的心脏。</p></div>
+          <div class="dish-card" data-tip-en="Rezala is a Mughal dish unique to Dhaka!" data-tip-zh="雷扎拉是达卡独特的莫卧儿菜肴！"><img src="images/Rezala.avif" alt="Rezala"/><h4 data-en="Rezala" data-zh="雷扎拉">雷扎拉</h4><p data-en="White Mughal mutton curry with yogurt and aromatic spices." data-zh="白色莫卧儿羊肉咖喱，配酸奶和芳香香料。">白色莫卧儿羊肉咖喱，配酸奶和芳香香料。</p></div>
+        </div>
+      </div>
+      <div class="tab-content" id="tab-street">
+        <div class="dish-grid">
+          <div class="dish-card" data-tip-en="Fuchka is Bangladesh's favourite street snack!" data-tip-zh="福查卡是孟加拉国最受欢迎的街头小吃！"><img src="images/Fuchka.jpeg" alt="Fuchka"/><h4 data-en="Fuchka" data-zh="福查卡">福查卡</h4><p data-en="Crispy hollow puri filled with spiced tamarind water and mashed potato." data-zh="脆空普里，内填香辣罗望子水和土豆泥。">脆空普里，内填香辣罗望子水和土豆泥。</p></div>
+          <div class="dish-card" data-tip-en="Jhalmuri was invented in Old Dhaka!" data-tip-zh="查尔穆里起源于老达卡！"><img src="images/Jhalmuri.jpg" alt="Jhalmuri"/><h4 data-en="Jhalmuri" data-zh="查尔穆里">查尔穆里</h4><p data-en="Puffed rice mixed with spices, mustard oil, onion, and green chilli." data-zh="膨化米与香料、芥末油、洋葱和青辣椒混合。">膨化米与香料、芥末油、洋葱和青辣椒混合。</p></div>
+          <div class="dish-card" data-tip-en="Chotpoti is often enjoyed at dusk!" data-tip-zh="乔特波蒂通常在黄昏时享用！"><img src="images/Chotpoti.JPG" alt="Chotpoti"/><h4 data-en="Chotpoti" data-zh="乔特波蒂">乔特波蒂</h4><p data-en="Spiced white peas with crunchy toppings — a sunset street staple." data-zh="辣白豌豆配脆料——黄昏街头的必备小吃。">辣白豌豆配脆料——黄昏街头的必备小吃。</p></div>
+          <div class="dish-card" data-tip-en="Haleem is served during Ramadan!" data-tip-zh="哈利姆在斋月期间供应！"><img src="images/Haleem.jpg" alt="Haleem"/><h4 data-en="Haleem" data-zh="哈利姆">哈利姆</h4><p data-en="Slow-cooked lentils, wheat, and meat — especially popular during Ramadan." data-zh="慢煮扁豆、小麦和肉——在斋月期间特别受欢迎。">慢煮扁豆、小麦和肉——在斋月期间特别受欢迎。</p></div>
+        </div>
+      </div>
+      <div class="tab-content" id="tab-desserts">
+        <div class="dish-grid">
+          <div class="dish-card" data-tip-en="Mishti Doi is made in clay pots!" data-tip-zh="甜酸奶在陶罐中制作！"><img src="images/Mishti Doi.jpg" alt="Mishti Doi"/><h4 data-en="Mishti Doi" data-zh="甜酸奶">甜酸奶</h4><p data-en="Caramelised sweet yogurt set in terracotta pots — a Bengal signature." data-zh="焦糖化的甜酸奶在陶罐中凝固——孟加拉的标志性甜点。">焦糖化的甜酸奶在陶罐中凝固——孟加拉的标志性甜点。</p></div>
+          <div class="dish-card" data-tip-en="Roshogolla was invented in Bengal!" data-tip-zh="罗索果拉起源于孟加拉！"><img src="images/Roshogolla.jpg" alt="Roshogolla"/><h4 data-en="Roshogolla" data-zh="罗索果拉">罗索果拉</h4><p data-en="Soft spongy cheese balls soaked in light sugar syrup." data-zh="柔软海绵状的奶酪球浸泡在淡糖浆中。">柔软海绵状的奶酪球浸泡在淡糖浆中。</p></div>
+          <div class="dish-card" data-tip-en="Pitha is made during winter harvest festivals!" data-tip-zh="皮扎在冬季丰收节期间制作！"><img src="images/Pitha.jpg" alt="Pitha"/><h4 data-en="Pitha (Rice Cakes)" data-zh="皮扎（米饼）">皮扎（米饼）</h4><p data-en="Hand-made rice cakes filled with coconut, molasses, or sesame." data-zh="手工制作的米饼，内填椰子、糖蜜或芝麻。">手工制作的米饼，内填椰子、糖蜜或芝麻。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <span class="brand-icon">🇧🇩</span>
+      <span data-en="Bangladesh Portal" data-zh="孟加拉国门户">孟加拉国门户</span>
+    </div>
+    <p class="footer-copy" data-en="© 2026 Bangladesh Cultural Portal. All rights reserved." data-zh="© 2026 孟加拉国文化门户。保留所有权利。">© 2026 孟加拉国文化门户。保留所有权利。</p>
+    <div class="footer-socials">
+      <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+      <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+      <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+      <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title data-en="Bangladesh – Contact" data-zh="孟加拉国 – 联系我们">孟加拉国 – 联系我们</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+<nav class="navbar" id="navbar">
+  <div class="nav-brand">
+    <span class="brand-icon">🇧🇩</span>
+    <span data-en="Bangladesh" data-zh="孟加拉国">孟加拉国</span>
+  </div>
+  <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+    <i class="fas fa-bars"></i>
+  </button>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="index.html"     data-page="home"      data-en="Home"         data-zh="首页">首页</a></li>
+    <li><a href="divisions.html" data-page="divisions" data-en="Divisions"    data-zh="行政区">行政区</a></li>
+    <li><a href="nature.html"    data-page="nature"    data-en="Nature"       data-zh="自然奇观">自然奇观</a></li>
+    <li><a href="festivals.html" data-page="festivals" data-en="Festivals"    data-zh="节日">节日</a></li>
+    <li><a href="cuisine.html"   data-page="cuisine"   data-en="Cuisine"      data-zh="美食">美食</a></li>
+    <li><a href="icons.html"     data-page="icons"     data-en="Icons"        data-zh="文化名人">文化名人</a></li>
+    <li><a href="art.html"       data-page="art"       data-en="Art"          data-zh="艺术手工">艺术手工</a></li>
+    <li><a href="history.html"   data-page="history"   data-en="History"      data-zh="历史古迹">历史古迹</a></li>
+    <li><a href="rivers.html"    data-page="rivers"    data-en="Rivers"       data-zh="河流生活">河流生活</a></li>
+    <li><a href="travel.html"    data-page="travel"    data-en="Travel"       data-zh="旅行指南">旅行指南</a></li>
+    <li><a href="gallery.html"   data-page="gallery"   data-en="Gallery"      data-zh="图片库">图片库</a></li>
+    <li><a href="contact.html"   data-page="contact"   data-en="Contact"      data-zh="联系我们">联系我们</a></li>
+  </ul>
+  <div class="lang-switcher">
+  <button id="themeBtn" class="lang-btn" aria-label="Toggle theme">
+    <i class="fas fa-moon"></i>
+  </button>
+  <button id="langBtn" class="lang-btn">
+    <i class="fas fa-globe"></i>
+    <span id="langLabel">EN</span>
+  </button>
+</div>
+</nav>
+
+<main>
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title" data-en="Contact Us" data-zh="联系我们">联系我们</h2>
+      <div class="contact-layout">
+        <div class="contact-form-wrap">
+          <form id="contactForm" novalidate>
+  <div class="form-group">
+    <label for="cName" data-en="Your Name" data-zh="您的姓名">您的姓名</label>
+    <input type="text" id="cName" data-ph-en="Enter your name" data-ph-zh="输入您的姓名" placeholder="输入您的姓名"/>
+    <span class="form-error" id="nameErr"></span>
+  </div>
+  <div class="form-group">
+    <label for="cEmail" data-en="Email Address" data-zh="电子邮件地址">电子邮件地址</label>
+    <input type="email" id="cEmail" data-ph-en="Enter your email" data-ph-zh="输入您的电子邮件" placeholder="输入您的电子邮件"/>
+    <span class="form-error" id="emailErr"></span>
+  </div>
+  <div class="form-group">
+    <label for="cMsg" data-en="Message" data-zh="留言">留言</label>
+    <textarea id="cMsg" rows="5" data-ph-en="Write your message here…" data-ph-zh="在此写下您的留言…" placeholder="在此写下您的留言…"></textarea>
+    <span class="form-error" id="msgErr"></span>
+  </div>
+  <button type="submit" class="btn btn-primary" data-en="Send Message" data-zh="发送留言">发送留言</button>
+</form>
+          <div class="form-success" id="formSuccess" style="display:none">
+            <i class="fas fa-check-circle"></i>
+            <p data-en="Thank you! Your message has been sent successfully." data-zh="谢谢！您的留言已成功发送。">谢谢！您的留言已成功发送。</p>
+          </div>
+        </div>
+        <div class="map-placeholder">
+          <img src="images/map.jpg" alt="Map"/>
+          <div class="map-label"><i class="fas fa-map-marker-alt"></i><span data-en="Bangladesh" data-zh="孟加拉国">孟加拉国</span></div>
+        </div>
+      </div>
+      <div class="team-section">
+        <h3 class="section-title" data-en="Meet the Team" data-zh="认识团队">认识团队</h3>
+        <div class="team-grid">
+          <div class="team-card"><img src="images/bishal.jpg" alt="Shaid Ahmed Bishal"/><h4 data-en="Shaid Ahmed Bishal" data-zh="战士">战士</h4><p data-en="Lead Developer &amp; Content Director" data-zh="首席开发人员和内容总监">首席开发人员和内容总监</p><div class="team-socials"><a href="#"><i class="fab fa-linkedin"></i></a><a href="#"><i class="fab fa-twitter"></i></a></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <span class="brand-icon">🇧🇩</span>
+      <span data-en="Bangladesh Portal" data-zh="孟加拉国门户">孟加拉国门户</span>
+    </div>
+    <p class="footer-copy" data-en="© 2026 Bangladesh Cultural Portal. All rights reserved." data-zh="© 2026 孟加拉国文化门户。保留所有权利。">© 2026 孟加拉国文化门户。保留所有权利。</p>
+    <div class="footer-socials">
+      <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+      <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+      <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+      <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

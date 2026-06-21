@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title data-en="Bangladesh – Art & Handicraft" data-zh="孟加拉国 – 艺术手工">孟加拉国 – 艺术手工</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+<nav class="navbar" id="navbar">
+  <div class="nav-brand">
+    <span class="brand-icon">🇧🇩</span>
+    <span data-en="Bangladesh" data-zh="孟加拉国">孟加拉国</span>
+  </div>
+  <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+    <i class="fas fa-bars"></i>
+  </button>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="index.html"     data-page="home"      data-en="Home"         data-zh="首页">首页</a></li>
+    <li><a href="divisions.html" data-page="divisions" data-en="Divisions"    data-zh="行政区">行政区</a></li>
+    <li><a href="nature.html"    data-page="nature"    data-en="Nature"       data-zh="自然奇观">自然奇观</a></li>
+    <li><a href="festivals.html" data-page="festivals" data-en="Festivals"    data-zh="节日">节日</a></li>
+    <li><a href="cuisine.html"   data-page="cuisine"   data-en="Cuisine"      data-zh="美食">美食</a></li>
+    <li><a href="icons.html"     data-page="icons"     data-en="Icons"        data-zh="文化名人">文化名人</a></li>
+    <li><a href="art.html"       data-page="art"       data-en="Art"          data-zh="艺术手工">艺术手工</a></li>
+    <li><a href="history.html"   data-page="history"   data-en="History"      data-zh="历史古迹">历史古迹</a></li>
+    <li><a href="rivers.html"    data-page="rivers"    data-en="Rivers"       data-zh="河流生活">河流生活</a></li>
+    <li><a href="travel.html"    data-page="travel"    data-en="Travel"       data-zh="旅行指南">旅行指南</a></li>
+    <li><a href="gallery.html"   data-page="gallery"   data-en="Gallery"      data-zh="图片库">图片库</a></li>
+    <li><a href="contact.html"   data-page="contact"   data-en="Contact"      data-zh="联系我们">联系我们</a></li>
+  </ul>
+  <div class="lang-switcher">
+  <button id="themeBtn" class="lang-btn" aria-label="Toggle theme">
+    <i class="fas fa-moon"></i>
+  </button>
+  <button id="langBtn" class="lang-btn">
+    <i class="fas fa-globe"></i>
+    <span id="langLabel">EN</span>
+  </button>
+</div>
+</nav>
+
+<main>
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title" data-en="Art &amp; Handicraft" data-zh="艺术与手工艺">艺术与手工艺</h2>
+      <p class="section-sub" data-en="From Muslin weaving to Nakshi Kantha — centuries of artisanal mastery." data-zh="从莫斯林织造到纳克什坎塔——几个世纪的工匠技艺。">从莫斯林织造到纳克什坎塔——几个世纪的工匠技艺。</p>
+      <div class="carousel" id="artCarousel">
+        <div class="carousel-track" id="carouselTrack">
+          <div class="carousel-slide"><img src="images/Muslin.jpg" alt="Muslin"/><div class="slide-caption"><h3 data-en="Muslin Weaving" data-zh="莫斯林织造">莫斯林织造</h3><p data-en="Dhaka Muslin was so fine it was called 'Woven Air' — threads 300 microns thin." data-zh="达卡莫斯林如此精细，被称为'织造的空气'——线条仅300微米细。">达卡莫斯林如此精细，被称为'织造的空气'。</p></div></div>
+          <div class="carousel-slide"><img src="images/knokshi_katha.jpg" alt="Nakshi Kantha"/><div class="slide-caption"><h3 data-en="Nakshi Kantha Embroidery" data-zh="纳克什坎塔刺绣">纳克什坎塔刺绣</h3><p data-en="Intricate stitched quilts telling stories of nature, mythology, and daily life." data-zh="精致的缝制被子，讲述自然、神话和日常生活的故事。">精致的缝制被子，讲述自然、神话和日常生活的故事。</p></div></div>
+          <div class="carousel-slide"><img src="images/Jamdani_Saree.webp" alt="Jamdani"/><div class="slide-caption"><h3 data-en="Jamdani Saree" data-zh="贾姆达尼纱丽">贾姆达尼纱丽</h3><p data-en="UNESCO-listed handwoven saree with geometric floral motifs — takes weeks to craft." data-zh="联合国教科文组织列名的手织纱丽，带有几何花卉图案——需要数周制作。">UNESCO列名的手织纱丽。</p></div></div>
+          <div class="carousel-slide"><img src="images/Teracota.jpg" alt="Terracotta"/><div class="slide-caption"><h3 data-en="Terracotta Craft" data-zh="赤陶工艺">赤陶工艺</h3><p data-en="Clay pottery from Rajshahi and Comilla — from storage pots to intricate sculptures." data-zh="来自拉杰沙希和库米拉的陶器——从储存罐到精致的雕塑。">来自拉杰沙希和库米拉的陶器。</p></div></div>
+          <div class="carousel-slide"><img src="images/Rickshaw_Art.jpg" alt="Rickshaw Art"/><div class="slide-caption"><h3 data-en="Rickshaw Art" data-zh="人力车艺术">人力车艺术</h3><p data-en="Dhaka's colourful rickshaws are rolling canvases — a unique urban folk art form." data-zh="达卡色彩斑斓的人力车是滚动的画布——一种独特的城市民间艺术形式。">达卡色彩斑斓的人力车。</p></div></div>
+          <div class="carousel-slide"><img src="images/Bamboo_Craft.webp" alt="Bamboo"/><div class="slide-caption"><h3 data-en="Bamboo &amp; Cane Craft" data-zh="竹藤工艺">竹藤工艺</h3><p data-en="Sylhet and Chittagong artisans weave baskets, furniture, and musical instruments." data-zh="锡尔赫特和吉大港工匠编织篮子、家具和乐器。">锡尔赫特和吉大港工匠编织篮子。</p></div></div>
+        </div>
+        <button class="carousel-btn prev" id="prevBtn"><i class="fas fa-chevron-left"></i></button>
+        <button class="carousel-btn next" id="nextBtn"><i class="fas fa-chevron-right"></i></button>
+        <div class="carousel-dots" id="carouselDots"></div>
+      </div>
+      <div class="video-wrapper">
+  <iframe 
+    width="100%" 
+    height="450" 
+    src="https://www.youtube.com/embed/Cn4G2lZ_g2I?si=8yzMWTPIgn9CyESu" 
+    title="Bangladeshi Art & Handicraft Documentary" 
+    frameborder="0" 
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+    referrerpolicy="strict-origin-when-cross-origin" 
+    allowfullscreen>
+  </iframe>
+</div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <span class="brand-icon">🇧🇩</span>
+      <span data-en="Bangladesh Portal" data-zh="孟加拉国门户">孟加拉国门户</span>
+    </div>
+    <p class="footer-copy" data-en="© 2026 Bangladesh Cultural Portal. All rights reserved." data-zh="© 2026 孟加拉国文化门户。保留所有权利。">© 2026 孟加拉国文化门户。保留所有权利。</p>
+    <div class="footer-socials">
+      <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+      <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+      <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+      <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

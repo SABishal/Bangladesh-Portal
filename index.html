@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title data-en="Bangladesh – Home" data-zh="孟加拉国 – 首页">孟加拉国 – 首页</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+<nav class="navbar" id="navbar">
+  <div class="nav-brand">
+    <span class="brand-icon">🇧🇩</span>
+    <span data-en="Bangladesh" data-zh="孟加拉国">孟加拉国</span>
+  </div>
+  <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+    <i class="fas fa-bars"></i>
+  </button>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="index.html"     data-page="home"      data-en="Home"         data-zh="首页">首页</a></li>
+    <li><a href="divisions.html" data-page="divisions" data-en="Divisions"    data-zh="行政区">行政区</a></li>
+    <li><a href="nature.html"    data-page="nature"    data-en="Nature"       data-zh="自然奇观">自然奇观</a></li>
+    <li><a href="festivals.html" data-page="festivals" data-en="Festivals"    data-zh="节日">节日</a></li>
+    <li><a href="cuisine.html"   data-page="cuisine"   data-en="Cuisine"      data-zh="美食">美食</a></li>
+    <li><a href="icons.html"     data-page="icons"     data-en="Icons"        data-zh="文化名人">文化名人</a></li>
+    <li><a href="art.html"       data-page="art"       data-en="Art"          data-zh="艺术手工">艺术手工</a></li>
+    <li><a href="history.html"   data-page="history"   data-en="History"      data-zh="历史古迹">历史古迹</a></li>
+    <li><a href="rivers.html"    data-page="rivers"    data-en="Rivers"       data-zh="河流生活">河流生活</a></li>
+    <li><a href="travel.html"    data-page="travel"    data-en="Travel"       data-zh="旅行指南">旅行指南</a></li>
+    <li><a href="gallery.html"   data-page="gallery"   data-en="Gallery"      data-zh="图片库">图片库</a></li>
+    <li><a href="contact.html"   data-page="contact"   data-en="Contact"      data-zh="联系我们">联系我们</a></li>
+  </ul>
+  <div class="lang-switcher">
+  <button id="themeBtn" class="lang-btn" aria-label="Toggle theme">
+    <i class="fas fa-moon"></i>
+  </button>
+  <button id="langBtn" class="lang-btn">
+    <i class="fas fa-globe"></i>
+    <span id="langLabel">EN</span>
+  </button>
+</div>
+</nav>
+
+<main>
+  <!-- Hero -->
+  <section class="hero" style="background-image: url('images/hero.png')">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <h1 data-en="Discover Bangladesh" data-zh="探索孟加拉国">探索孟加拉国</h1>
+      <p data-en="Land of rivers, traditions, and timeless beauty" data-zh="河流之国，传统与美丽并存">河流之国，传统与美丽并存</p>
+      <a href="gallery.html" class="btn btn-primary" data-en="Explore Gallery" data-zh="探索图片库">探索图片库</a>
+    </div>
+  </section>
+
+  <!-- Did You Know? Section -->
+<section class="didyouknow-section">
+  <div class="container">
+    <div class="didyouknow-box">
+      <div class="dyk-icon">
+        <i class="fas fa-lightbulb"></i>
+      </div>
+      <div class="dyk-content">
+        <span class="dyk-label" data-en="DID YOU KNOW?" data-zh="💡 你知道吗？">💡 你知道吗？</span>
+        <p id="dykFact" class="dyk-fact">
+          Bangladesh has over 700 rivers flowing through its land.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <!-- Feature Cards -->
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title" data-en="Why Bangladesh?" data-zh="为何选择孟加拉国？">为何选择孟加拉国？</h2>
+      <div class="feature-grid">
+        <div class="feature-card">
+          <img src="images/rivers.jpg" alt="Rivers" />
+          <div class="feature-body">
+            <i class="fas fa-water"></i>
+            <h3 data-en="700+ Rivers" data-zh="700多条河流">700多条河流</h3>
+            <p data-en="Bangladesh is crisscrossed by over 700 rivers, earning it the title 'Land of Rivers'." data-zh="孟加拉国有超过700条河流纵横交错，被誉为'河流之国'。">孟加拉国有超过700条河流纵横交错，被誉为'河流之国'。</p>
+          </div>
+        </div>
+        <div class="feature-card">
+          <img src="images/cox bazar.jpg" alt="Cox's Bazar" />
+          <div class="feature-body">
+            <i class="fas fa-umbrella-beach"></i>
+            <h3 data-en="World's Longest Beach" data-zh="世界最长海滩">世界最长海滩</h3>
+            <p data-en="Cox's Bazar stretches 120 km — the longest natural sea beach on Earth." data-zh="科克斯巴扎尔绵延120公里——地球上最长的天然海滩。">科克斯巴扎尔绵延120公里——地球上最长的天然海滩。</p>
+          </div>
+        </div>
+        <div class="feature-card">
+          <img src="images/sundarbans.jpg" alt="Sundarbans" />
+          <div class="feature-body">
+            <i class="fas fa-tree"></i>
+            <h3 data-en="Sundarbans Mangroves" data-zh="孙达班红树林">孙达班红树林</h3>
+            <p data-en="Home to the Royal Bengal Tiger and the world's largest mangrove forest." data-zh="这里是皇家孟加拉虎的家园，也是世界上最大的红树林。">这里是皇家孟加拉虎的家园，也是世界上最大的红树林。</p>
+          </div>
+        </div>
+        <div class="feature-card">
+          <img src="images/baul.jpg" alt="Culture" />
+          <div class="feature-body">
+            <i class="fas fa-music"></i>
+            <h3 data-en="Rich Cultural Heritage" data-zh="丰富的文化遗产">丰富的文化遗产</h3>
+            <p data-en="From Baul music to Muslin weaving — a culture woven through millennia." data-zh="从鲍尔音乐到莫斯林织造——千年文化的交织融合。">从鲍尔音乐到莫斯林织造——千年文化的交织融合。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats -->
+  <section class="stats-section">
+    <div class="container stats-grid">
+      <div class="stat-item"><span class="stat-number" data-target="164">0</span><span>M+</span><p data-en="Population" data-zh="人口">人口</p></div>
+      <div class="stat-item"><span class="stat-number" data-target="700">0</span><span>+</span><p data-en="Rivers" data-zh="河流">河流</p></div>
+      <div class="stat-item"><span class="stat-number" data-target="120">0</span><span>km</span><p data-en="Longest Beach" data-zh="最长海滩">最长海滩</p></div>
+      <div class="stat-item"><span class="stat-number" data-target="6000">0</span><span>+</span><p data-en="Years of History" data-zh="年历史">年历史</p></div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section">
+    <div class="container cta-inner">
+      <img src="images/sylhet_division.webp" alt="Bangladesh Landscape" class="cta-img" />
+      <div class="cta-text">
+        <h2 data-en="Ready to Explore?" data-zh="准备好探索了吗？">准备好探索了吗？</h2>
+        <p data-en="Dive into our curated photo gallery and see Bangladesh in full colour." data-zh="浏览我们精心策划的图片库，感受色彩斑斓的孟加拉国。">浏览我们精心策划的图片库，感受色彩斑斓的孟加拉国。</p>
+        <a href="gallery.html" class="btn btn-primary" data-en="View Gallery" data-zh="查看图片库">查看图片库</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <span class="brand-icon">🇧🇩</span>
+      <span data-en="Bangladesh Portal" data-zh="孟加拉国门户">孟加拉国门户</span>
+    </div>
+    <p class="footer-copy" data-en="© 2026 Bangladesh Cultural Portal. All rights reserved." data-zh="© 2026 孟加拉国文化门户。保留所有权利。">© 2026 孟加拉国文化门户。保留所有权利。</p>
+    <div class="footer-socials">
+      <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+      <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+      <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+      <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title data-en="Bangladesh – Photo Gallery" data-zh="孟加拉国 – 图片库">孟加拉国 – 图片库</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+<nav class="navbar" id="navbar">
+  <div class="nav-brand">
+    <span class="brand-icon">🇧🇩</span>
+    <span data-en="Bangladesh" data-zh="孟加拉国">孟加拉国</span>
+  </div>
+  <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+    <i class="fas fa-bars"></i>
+  </button>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="index.html"     data-page="home"      data-en="Home"         data-zh="首页">首页</a></li>
+    <li><a href="divisions.html" data-page="divisions" data-en="Divisions"    data-zh="行政区">行政区</a></li>
+    <li><a href="nature.html"    data-page="nature"    data-en="Nature"       data-zh="自然奇观">自然奇观</a></li>
+    <li><a href="festivals.html" data-page="festivals" data-en="Festivals"    data-zh="节日">节日</a></li>
+    <li><a href="cuisine.html"   data-page="cuisine"   data-en="Cuisine"      data-zh="美食">美食</a></li>
+    <li><a href="icons.html"     data-page="icons"     data-en="Icons"        data-zh="文化名人">文化名人</a></li>
+    <li><a href="art.html"       data-page="art"       data-en="Art"          data-zh="艺术手工">艺术手工</a></li>
+    <li><a href="history.html"   data-page="history"   data-en="History"      data-zh="历史古迹">历史古迹</a></li>
+    <li><a href="rivers.html"    data-page="rivers"    data-en="Rivers"       data-zh="河流生活">河流生活</a></li>
+    <li><a href="travel.html"    data-page="travel"    data-en="Travel"       data-zh="旅行指南">旅行指南</a></li>
+    <li><a href="gallery.html"   data-page="gallery"   data-en="Gallery"      data-zh="图片库">图片库</a></li>
+    <li><a href="contact.html"   data-page="contact"   data-en="Contact"      data-zh="联系我们">联系我们</a></li>
+  </ul>
+  <div class="lang-switcher">
+  <button id="themeBtn" class="lang-btn" aria-label="Toggle theme">
+    <i class="fas fa-moon"></i>
+  </button>
+  <button id="langBtn" class="lang-btn">
+    <i class="fas fa-globe"></i>
+    <span id="langLabel">EN</span>
+  </button>
+</div>
+</nav>
+
+<main>
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title" data-en="Photo Gallery" data-zh="图片库">图片库</h2>
+      <p class="section-sub" data-en="Click any image to view it full size." data-zh="单击任意图片以全屏查看。">单击任意图片以全屏查看。</p>
+      <div class="gallery-grid" id="galleryGrid">
+        <div class="gallery-item" data-index="0"><img src="images/cox bazar.jpg" alt="Gallery 1"/><div class="gallery-overlay"><i class="fas fa-expand"></i></div></div>
+        <div class="gallery-item" data-index="1"><img src="images/sundarbans.jpg" alt="Gallery 2"/><div class="gallery-overlay"><i class="fas fa-expand"></i></div></div>
+        <div class="gallery-item" data-index="2"><img src="images/rajshahi_division.jpg" alt="Gallery 3"/><div class="gallery-overlay"><i class="fas fa-expand"></i></div></div>
+        <div class="gallery-item" data-index="3"><img src="images/rangpur_division.jpg" alt="Gallery 4"/><div class="gallery-overlay"><i class="fas fa-expand"></i></div></div>
+        <div class="gallery-item" data-index="4"><img src="images/dhaka_division.webp" alt="Gallery 5"/><div class="gallery-overlay"><i class="fas fa-expand"></i></div></div>
+        <div class="gallery-item" data-index="5"><img src="images/barishal_division.jpg" alt="Gallery 6"/><div class="gallery-overlay"><i class="fas fa-expand"></i></div></div>
+        <div class="gallery-item" data-index="6"><img src="images/Lalbagh Fort.jpg" alt="Gallery 7"/><div class="gallery-overlay"><i class="fas fa-expand"></i></div></div>
+        <div class="gallery-item" data-index="7"><img src="images/khulna_division.jpg" alt="Gallery 8"/><div class="gallery-overlay"><i class="fas fa-expand"></i></div></div>
+        <div class="gallery-item" data-index="8"><img src="images/knokshi_katha.jpg" alt="Gallery 9"/><div class="gallery-overlay"><i class="fas fa-expand"></i></div></div>
+        <div class="gallery-item" data-index="9"><img src="images/Lawachara Forest.jpg" alt="Gallery 10"/><div class="gallery-overlay"><i class="fas fa-expand"></i></div></div>
+        <div class="gallery-item" data-index="10"><img src="images/Rickshaw_Art.jpg" alt="Gallery 11"/><div class="gallery-overlay"><i class="fas fa-expand"></i></div></div>
+        <div class="gallery-item" data-index="11"><img src="images/Madhabkunda Waterfall.jpg" alt="Gallery 12"/><div class="gallery-overlay"><i class="fas fa-expand"></i></div></div>
+        <div class="gallery-item" data-index="12"><img src="images/sajek.webp" alt="Gallery 13"/><div class="gallery-overlay"><i class="fas fa-expand"></i></div></div>
+        <div class="gallery-item" data-index="13"><img src="images/Saint Martin's Island.webp" alt="Gallery 14"/><div class="gallery-overlay"><i class="fas fa-expand"></i></div></div>
+        <div class="gallery-item" data-index="14"><img src="images/Srimangal Tea Garden.avif" alt="Gallery 15"/><div class="gallery-overlay"><i class="fas fa-expand"></i></div></div>
+        <div class="gallery-item" data-index="15"><img src="images/sylhet_division.webp" alt="Gallery 16"/><div class="gallery-overlay"><i class="fas fa-expand"></i></div></div>
+      </div>
+    </div>
+  </section>
+</main>
+<!-- Lightbox -->
+<div class="lightbox-overlay" id="lightboxOverlay">
+  <button class="lightbox-close"><i class="fas fa-times"></i></button>
+  <button class="lightbox-prev"><i class="fas fa-chevron-left"></i></button>
+  <div class="lightbox-inner">
+    <img id="lightboxImg" src="" alt="Lightbox"/>
+    <p id="lightboxCaption"></p>
+  </div>
+  <button class="lightbox-next"><i class="fas fa-chevron-right"></i></button>
+</div>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <span class="brand-icon">🇧🇩</span>
+      <span data-en="Bangladesh Portal" data-zh="孟加拉国门户">孟加拉国门户</span>
+    </div>
+    <p class="footer-copy" data-en="© 2026 Bangladesh Cultural Portal. All rights reserved." data-zh="© 2026 孟加拉国文化门户。保留所有权利。">© 2026 孟加拉国文化门户。保留所有权利。</p>
+    <div class="footer-socials">
+      <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+      <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+      <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+      <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

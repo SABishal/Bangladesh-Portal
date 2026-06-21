@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title data-en="Bangladesh – Cultural Icons" data-zh="孟加拉国 – 文化名人">孟加拉国 – 文化名人</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+<nav class="navbar" id="navbar">
+  <div class="nav-brand">
+    <span class="brand-icon">🇧🇩</span>
+    <span data-en="Bangladesh" data-zh="孟加拉国">孟加拉国</span>
+  </div>
+  <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+    <i class="fas fa-bars"></i>
+  </button>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="index.html"     data-page="home"      data-en="Home"         data-zh="首页">首页</a></li>
+    <li><a href="divisions.html" data-page="divisions" data-en="Divisions"    data-zh="行政区">行政区</a></li>
+    <li><a href="nature.html"    data-page="nature"    data-en="Nature"       data-zh="自然奇观">自然奇观</a></li>
+    <li><a href="festivals.html" data-page="festivals" data-en="Festivals"    data-zh="节日">节日</a></li>
+    <li><a href="cuisine.html"   data-page="cuisine"   data-en="Cuisine"      data-zh="美食">美食</a></li>
+    <li><a href="icons.html"     data-page="icons"     data-en="Icons"        data-zh="文化名人">文化名人</a></li>
+    <li><a href="art.html"       data-page="art"       data-en="Art"          data-zh="艺术手工">艺术手工</a></li>
+    <li><a href="history.html"   data-page="history"   data-en="History"      data-zh="历史古迹">历史古迹</a></li>
+    <li><a href="rivers.html"    data-page="rivers"    data-en="Rivers"       data-zh="河流生活">河流生活</a></li>
+    <li><a href="travel.html"    data-page="travel"    data-en="Travel"       data-zh="旅行指南">旅行指南</a></li>
+    <li><a href="gallery.html"   data-page="gallery"   data-en="Gallery"      data-zh="图片库">图片库</a></li>
+    <li><a href="contact.html"   data-page="contact"   data-en="Contact"      data-zh="联系我们">联系我们</a></li>
+  </ul>
+  <div class="lang-switcher">
+  <button id="themeBtn" class="lang-btn" aria-label="Toggle theme">
+    <i class="fas fa-moon"></i>
+  </button>
+  <button id="langBtn" class="lang-btn">
+    <i class="fas fa-globe"></i>
+    <span id="langLabel">EN</span>
+  </button>
+</div>
+</nav>
+
+<main>
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title" data-en="Cultural Icons of Bangladesh" data-zh="孟加拉国的文化名人">孟加拉国的文化名人</h2>
+      <p class="section-sub" data-en="Giants of literature, music, science, and liberation who shaped a nation." data-zh="塑造一个国家的文学、音乐、科学和解放的巨人。">塑造一个国家的文学、音乐、科学和解放的巨人。</p>
+      
+      <div class="icons-grid">
+        <!-- 1. Kazi Nazrul Islam -->
+        <div class="icon-card" data-modal-id="modal-1">
+          <div class="icon-img">
+            <img src="images/kazi_nazrul.jpg" alt="Kazi Nazrul Islam"/>
+          </div>
+          <h3 data-en="Kazi Nazrul Islam" data-zh="卡齐·纳兹鲁尔·伊斯兰">卡齐·纳兹鲁尔·伊斯兰</h3>
+          <p data-en="Rebel Poet &amp; National Poet" data-zh="反叛诗人与国家诗人">反叛诗人与国家诗人</p>
+          <div class="icon-socials"><i class="fas fa-drum"></i></div>
+        </div>
+
+        <!-- 2. Rabindranath Tagore -->
+        <div class="icon-card" data-modal-id="modal-2">
+          <div class="icon-img">
+            <img src="images/Rabi_Thakur.avif" alt="Rabindranath Tagore"/>
+          </div>
+          <h3 data-en="Rabindranath Tagore" data-zh="泰戈尔">泰戈尔</h3>
+          <p data-en="Poet &amp; Nobel Laureate" data-zh="诗人与诺贝尔奖得主">诗人与诺贝尔奖得主</p>
+          <div class="icon-socials"><i class="fas fa-feather-alt"></i></div>
+        </div>
+
+        <!-- 3. Shahid Ziaur Rahman -->
+        <div class="icon-card" data-modal-id="modal-3">
+          <div class="icon-img">
+            <img src="images/Ziaur_Rahman.webp" alt="Shahid Ziaur Rahman"/>
+          </div>
+          <h3 data-en="Shahid Ziaur Rahman" data-zh="沙希德·齐亚·拉赫曼">沙希德·齐亚·拉赫曼</h3>
+          <p data-en="Martyr President &amp; Military Leader" data-zh="烈士总统与军事领袖">烈士总统与军事领袖</p>
+          <div class="icon-socials"><i class="fas fa-star"></i></div>
+        </div>
+
+        <!-- 4. Sheikh Mujibur Rahman -->
+        <div class="icon-card" data-modal-id="modal-4">
+          <div class="icon-img">
+            <img src="images/Bangabandhu.jpg" alt="Sheikh Mujibur Rahman"/>
+          </div>
+          <h3 data-en="Sheikh Mujibur Rahman" data-zh="谢赫·穆吉布尔·拉赫曼">谢赫·穆吉布尔·拉赫曼</h3>
+          <p data-en="Father of the Nation" data-zh="国父">国父</p>
+          <div class="icon-socials"><i class="fas fa-flag"></i></div>
+        </div>
+
+        <!-- 5. Dr. Muhammad Yunus -->
+        <div class="icon-card" data-modal-id="modal-5">
+          <div class="icon-img">
+            <img src="images/Muhammad Yunus.jpg" alt="Dr. Muhammad Yunus"/>
+          </div>
+          <h3 data-en="Dr. Muhammad Yunus" data-zh="穆罕默德·尤努斯博士">穆罕默德·尤努斯博士</h3>
+          <p data-en="Nobel Peace Prize — Microcredit Pioneer" data-zh="诺贝尔和平奖——微型信贷先驱">诺贝尔和平奖——微型信贷先驱</p>
+          <div class="icon-socials"><i class="fas fa-hand-holding-heart"></i></div>
+        </div>
+
+        <!-- 6. Maulana Abdul Hamid Khan Bhashani -->
+        <div class="icon-card" data-modal-id="modal-6">
+          <div class="icon-img">
+            <img src="images/Maulana Bhashani.jpg" alt="Maulana Abdul Hamid Khan Bhashani"/>
+          </div>
+          <h3 data-en="Maulana Bhashani" data-zh="毛拉纳·巴沙尼">毛拉纳·巴沙尼</h3>
+          <p data-en="Spiritual Leader &amp; Peasant Uprising Icon" data-zh="精神领袖与农民起义标志">精神领袖与农民起义标志</p>
+          <div class="icon-socials"><i class="fas fa-handshake"></i></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- =========================================== -->
+<!-- MODALS – 6 icons                             -->
+<!-- =========================================== -->
+
+<!-- Modal 1 – Kazi Nazrul Islam -->
+<div class="modal-overlay" id="modal-1">
+  <div class="modal-box">
+    <button class="modal-close"><i class="fas fa-times"></i></button>
+    <h3 data-en="Kazi Nazrul Islam (1899–1976)" data-zh="卡齐·纳兹鲁尔·伊斯兰 (1899–1976)">卡齐·纳兹鲁尔·伊斯兰 (1899–1976)</h3>
+    <p data-en="Bangladesh's National Poet, known as the 'Rebel Poet' for his fiery verses against oppression. He composed over 3,000 songs spanning Islamic hymns, folk tunes, and revolutionary anthems. His poetry inspired the 1971 Liberation War." data-zh="孟加拉国国家诗人，因其反对压迫的激烈诗句而被称为'反叛诗人'。他创作了3000多首歌曲，涵盖伊斯兰圣歌、民谣和革命赞美诗。他的诗歌激励了1971年的解放战争。">孟加拉国国家诗人，创作了3000多首歌曲。</p>
+  </div>
+</div>
+
+<!-- Modal 2 – Rabindranath Tagore -->
+<div class="modal-overlay" id="modal-2">
+  <div class="modal-box">
+    <button class="modal-close"><i class="fas fa-times"></i></button>
+    <h3 data-en="Rabindranath Tagore (1861–1941)" data-zh="泰戈尔 (1861–1941)">泰戈尔 (1861–1941)</h3>
+    <p data-en="Asia's first Nobel laureate (Literature, 1913), Tagore wrote Bangladesh's national anthem 'Amar Sonar Bangla'. He was a poet, novelist, painter, and composer who created over 2,000 songs. His work shaped the cultural renaissance of Bengal." data-zh="亚洲首位诺贝尔奖得主（文学奖，1913年），泰戈尔写下了孟加拉国国歌《我的金色孟加拉》。他是一位诗人、小说家、画家和作曲家，创作了2000多首歌曲。他的作品塑造了孟加拉的文化复兴。">亚洲首位诺贝尔奖得主，孟加拉国国歌作者。</p>
+  </div>
+</div>
+
+<!-- Modal 3 – Shahid Ziaur Rahman -->
+<div class="modal-overlay" id="modal-3">
+  <div class="modal-box">
+    <button class="modal-close"><i class="fas fa-times"></i></button>
+    <h3 data-en="Shahid Ziaur Rahman (1936–1981)" data-zh="沙希德·齐亚·拉赫曼 (1936–1981)">沙希德·齐亚·拉赫曼 (1936–1981)</h3>
+    <p data-en="Martyr President of Bangladesh and a key military leader during the 1971 Liberation War. He was awarded the Bir Uttom (highest military honor) and served as the 7th President of Bangladesh. He is remembered for his leadership and patriotism." data-zh="孟加拉国烈士总统，1971年解放战争期间的关键军事领袖。他被授予比鲁托姆（最高军事荣誉），并担任孟加拉国第七任总统。他以领导力和爱国精神被人们铭记。">孟加拉国烈士总统，1971年解放战争英雄。</p>
+  </div>
+</div>
+
+<!-- Modal 4 – Sheikh Mujibur Rahman -->
+<div class="modal-overlay" id="modal-4">
+  <div class="modal-box">
+    <button class="modal-close"><i class="fas fa-times"></i></button>
+    <h3 data-en="Sheikh Mujibur Rahman (1920–1975)" data-zh="谢赫·穆吉布尔·拉赫曼 (1920–1975)">谢赫·穆吉布尔·拉赫曼 (1920–1975)</h3>
+    <p data-en="Bangabandhu (Friend of Bengal) — the founding father of Bangladesh who led the 1971 Liberation War against Pakistani forces. His 7th March speech is listed in UNESCO's Memory of the World register. He is the most revered figure in Bangladesh's history." data-zh="班加邦杜（孟加拉之友）——孟加拉国的开国之父，领导了1971年反对巴基斯坦军队的解放战争。他的3月7日演讲被列入联合国教科文组织世界记忆名录。他是孟加拉国历史上最受尊敬的人物。">孟加拉国国父，1971年解放战争领袖。</p>
+  </div>
+</div>
+
+<!-- Modal 5 – Dr. Muhammad Yunus -->
+<div class="modal-overlay" id="modal-5">
+  <div class="modal-box">
+    <button class="modal-close"><i class="fas fa-times"></i></button>
+    <h3 data-en="Dr. Muhammad Yunus (b. 1940)" data-zh="穆罕默德·尤努斯博士（1940年生）">穆罕默德·尤努斯博士（1940年生）</h3>
+    <p data-en="Founder of Grameen Bank and pioneer of microcredit — awarded the Nobel Peace Prize in 2006 for his work lifting millions out of poverty through small loans. He is also the only Bangladeshi to receive the US Presidential Medal of Freedom." data-zh="格莱珉银行创始人和微型信贷先驱——2006年因其通过小额贷款使数百万人脱贫而获得诺贝尔和平奖。他也是唯一获得美国总统自由勋章的孟加拉国人。">格莱珉银行创始人，诺贝尔和平奖得主。</p>
+  </div>
+</div>
+
+<!-- Modal 6 – Maulana Abdul Hamid Khan Bhashani -->
+<div class="modal-overlay" id="modal-6">
+  <div class="modal-box">
+    <button class="modal-close"><i class="fas fa-times"></i></button>
+    <h3 data-en="Maulana Bhashani (1880–1976)" data-zh="毛拉纳·巴沙尼 (1880–1976)">毛拉纳·巴沙尼 (1880–1976)</h3>
+    <p data-en="A spiritual leader and political activist who championed the rights of peasants and the poor. He led the 1957 peasant uprising in East Pakistan and was known as the 'Wali of the Masses'. He is remembered for his lifelong struggle for social justice." data-zh="精神领袖和政治活动家，为农民和穷人的权利而奋斗。他领导了1957年在东巴基斯坦的农民起义，被称为'群众之沃利'。他以毕生为社会正义而奋斗而被铭记。">农民起义领袖，精神导师。</p>
+  </div>
+</div>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <span class="brand-icon">🇧🇩</span>
+      <span data-en="Bangladesh Portal" data-zh="孟加拉国门户">孟加拉国门户</span>
+    </div>
+    <p class="footer-copy" data-en="© 2026 Bangladesh Cultural Portal. All rights reserved." data-zh="© 2026 孟加拉国文化门户。保留所有权利。">© 2026 孟加拉国文化门户。保留所有权利。</p>
+    <div class="footer-socials">
+      <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+      <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+      <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+      <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

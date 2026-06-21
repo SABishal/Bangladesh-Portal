@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title data-en="Bangladesh – Natural Wonders" data-zh="孟加拉国 – 自然奇观">孟加拉国 – 自然奇观</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+<nav class="navbar" id="navbar">
+  <div class="nav-brand">
+    <span class="brand-icon">🇧🇩</span>
+    <span data-en="Bangladesh" data-zh="孟加拉国">孟加拉国</span>
+  </div>
+  <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+    <i class="fas fa-bars"></i>
+  </button>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="index.html"     data-page="home"      data-en="Home"         data-zh="首页">首页</a></li>
+    <li><a href="divisions.html" data-page="divisions" data-en="Divisions"    data-zh="行政区">行政区</a></li>
+    <li><a href="nature.html"    data-page="nature"    data-en="Nature"       data-zh="自然奇观">自然奇观</a></li>
+    <li><a href="festivals.html" data-page="festivals" data-en="Festivals"    data-zh="节日">节日</a></li>
+    <li><a href="cuisine.html"   data-page="cuisine"   data-en="Cuisine"      data-zh="美食">美食</a></li>
+    <li><a href="icons.html"     data-page="icons"     data-en="Icons"        data-zh="文化名人">文化名人</a></li>
+    <li><a href="art.html"       data-page="art"       data-en="Art"          data-zh="艺术手工">艺术手工</a></li>
+    <li><a href="history.html"   data-page="history"   data-en="History"      data-zh="历史古迹">历史古迹</a></li>
+    <li><a href="rivers.html"    data-page="rivers"    data-en="Rivers"       data-zh="河流生活">河流生活</a></li>
+    <li><a href="travel.html"    data-page="travel"    data-en="Travel"       data-zh="旅行指南">旅行指南</a></li>
+    <li><a href="gallery.html"   data-page="gallery"   data-en="Gallery"      data-zh="图片库">图片库</a></li>
+    <li><a href="contact.html"   data-page="contact"   data-en="Contact"      data-zh="联系我们">联系我们</a></li>
+  </ul>
+  <div class="lang-switcher">
+  <button id="themeBtn" class="lang-btn" aria-label="Toggle theme">
+    <i class="fas fa-moon"></i>
+  </button>
+  <button id="langBtn" class="lang-btn">
+    <i class="fas fa-globe"></i>
+    <span id="langLabel">EN</span>
+  </button>
+</div>
+</nav>
+
+<main>
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title" data-en="Natural Wonders" data-zh="自然奇观">自然奇观</h2>
+      <p class="section-sub" data-en="From mangrove forests to serene tea gardens — Bangladesh's nature is breathtaking." data-zh="从红树林到宁静的茶园——孟加拉国的自然风光令人叹为观止。">从红树林到宁静的茶园——孟加拉国的自然风光令人叹为观止。</p>
+      <div class="masonry-grid">
+        <div class="wonder-card"><img src="images/sundarban.jpg" alt="Sundarbans"/><div class="wonder-body"><h3 data-en="Sundarbans" data-zh="孙达班">孙达班</h3><p data-en="UNESCO World Heritage site and habitat of the Royal Bengal Tiger." data-zh="联合国教科文组织世界遗产，皇家孟加拉虎的栖息地。">联合国教科文组织世界遗产，皇家孟加拉虎的栖息地。</p><button class="like-btn" data-id="1"><i class="fas fa-heart"></i> <span class="like-count">0</span></button></div></div>
+        <div class="wonder-card"><img src="images/cox bazar.jpg" alt="Cox's Bazar"/><div class="wonder-body"><h3 data-en="Cox's Bazar" data-zh="科克斯巴扎尔">科克斯巴扎尔</h3><p data-en="The world's longest uninterrupted natural sandy beach, stretching 120 km." data-zh="世界上最长的连续天然沙滩，绵延120公里。">世界上最长的连续天然沙滩，绵延120公里。</p><button class="like-btn" data-id="2"><i class="fas fa-heart"></i> <span class="like-count">0</span></button></div></div>
+        <div class="wonder-card"><img src="images/sajek.webp" alt="Sajek Valley"/><div class="wonder-body"><h3 data-en="Sajek Valley" data-zh="萨杰克山谷">萨杰克山谷</h3><p data-en="Cloud-kissed hills of the Chittagong Hill Tracts with tribal villages." data-zh="吉大港山区云雾缭绕的山丘与部落村庄。">吉大港山区云雾缭绕的山丘与部落村庄。</p><button class="like-btn" data-id="3"><i class="fas fa-heart"></i> <span class="like-count">0</span></button></div></div>
+        <div class="wonder-card"><img src="images/Lawachara Forest.jpg" alt="Lawachara"/><div class="wonder-body"><h3 data-en="Lawachara Forest" data-zh="劳瓦恰拉森林">劳瓦恰拉森林</h3><p data-en="A tropical rainforest in Sylhet — home to the Hoolock Gibbon." data-zh="锡尔赫特的热带雨林——长臂猿的家园。">锡尔赫特的热带雨林——长臂猿的家园。</p><button class="like-btn" data-id="4"><i class="fas fa-heart"></i> <span class="like-count">0</span></button></div></div>
+        <div class="wonder-card"><img src="images/Madhabkunda Waterfall.jpg" alt="Madhabkunda"/><div class="wonder-body"><h3 data-en="Madhabkunda Waterfall" data-zh="马达夫昆达瀑布">马达夫昆达瀑布</h3><p data-en="Bangladesh's largest waterfall, cascading 162 ft through lush forest." data-zh="孟加拉国最大的瀑布，在茂密森林中飞流直下162英尺。">孟加拉国最大的瀑布，在茂密森林中飞流直下162英尺。</p><button class="like-btn" data-id="5"><i class="fas fa-heart"></i> <span class="like-count">0</span></button></div></div>
+        <div class="wonder-card"><img src="images/Srimangal Tea Garden.avif" alt="Srimangal"/><div class="wonder-body"><h3 data-en="Srimangal Tea Garden" data-zh="斯里蒙加尔茶园">斯里蒙加尔茶园</h3><p data-en="The 'Tea Capital of Bangladesh' — endless emerald-green terraces." data-zh="'孟加拉国茶叶之都'——无尽的翠绿梯田。">孟加拉国茶叶之都——无尽的翠绿梯田。</p><button class="like-btn" data-id="6"><i class="fas fa-heart"></i> <span class="like-count">0</span></button></div></div>
+        <div class="wonder-card"><img src="images/Hakaluki Haor" alt="Hakaluki"/><div class="wonder-body"><h3 data-en="Hakaluki Haor" data-zh="哈卡卢基哈尔湿地">哈卡卢基哈尔湿地</h3><p data-en="One of South Asia's largest freshwater wetlands, a bird sanctuary." data-zh="南亚最大的淡水湿地之一，是鸟类的天堂。">南亚最大的淡水湿地之一，是鸟类的天堂。</p><button class="like-btn" data-id="7"><i class="fas fa-heart"></i> <span class="like-count">0</span></button></div></div>
+        <div class="wonder-card"><img src="images/Saint Martin's Island.webp" alt="St Martin"/><div class="wonder-body"><h3 data-en="Saint Martin's Island" data-zh="圣马丁岛">圣马丁岛</h3><p data-en="Bangladesh's only coral island — crystal-clear water and tropical fish." data-zh="孟加拉国唯一的珊瑚岛——清澈的海水和热带鱼类。">孟加拉国唯一的珊瑚岛——清澈的海水和热带鱼类。</p><button class="like-btn" data-id="8"><i class="fas fa-heart"></i> <span class="like-count">0</span></button></div></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <span class="brand-icon">🇧🇩</span>
+      <span data-en="Bangladesh Portal" data-zh="孟加拉国门户">孟加拉国门户</span>
+    </div>
+    <p class="footer-copy" data-en="© 2026 Bangladesh Cultural Portal. All rights reserved." data-zh="© 2026 孟加拉国文化门户。保留所有权利。">© 2026 孟加拉国文化门户。保留所有权利。</p>
+    <div class="footer-socials">
+      <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+      <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+      <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+      <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
